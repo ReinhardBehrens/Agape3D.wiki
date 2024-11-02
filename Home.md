@@ -1,6 +1,8 @@
 **Welcome to the Agape3D wiki! **
 
-We are building a free and open source game engine that will surpase that of the Unreal gamneing engine. 
+![Agape 3D](https://www.aplisse.com/wp-content/uploads/2024/11/logo-no-background_1.png)
+
+We are building a free and open source game engine that will surpase that of the Unreal gaming engine. We see it as a personal challenge to claim the prize for best game engine, and keeping the name of Jesus high.
 
 For Celestial Forge Studios, the initial five core modules are designed to directly compete with Unreal Tournament's most compelling features, ensuring high-performance, immersive RPG gameplay:
 
